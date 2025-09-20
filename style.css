@@ -1,0 +1,63 @@
+/* style.css - Main styles for the project */
+
+.container {
+    max-width: 960px;
+    margin: 2rem auto;
+    padding: 1rem;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.main-header {
+    text-align: center;
+    padding: 2rem 0;
+    background-color: #007BFF;
+    color: white;
+}
+
+.main-header h1 {
+    font-size: 2.5rem;
+}
+
+.main-header p {
+    font-size: 1.2rem;
+}
+
+.right-section {
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-radius: 8px;
+    transition: transform 0.3s ease-in-out;
+}
+
+.right-section:hover {
+    transform: translateY(-5px);
+}
+
+.right-section h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+}
+
+.right-section p {
+    font-size: 1rem;
+}
+
+.image-placeholder {
+    margin-top: 1rem;
+    text-align: center;
+}
+
+.image-placeholder img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.main-footer {
+    text-align: center;
+    padding: 1rem 0;
+    background-color: #333;
+    color: white;
+    margin-top: 2rem;
+}

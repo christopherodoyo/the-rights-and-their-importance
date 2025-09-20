@@ -1,0 +1,10 @@
+/* vivid.css - Styles for a vivid, bold theme */
+.vivid-style {
+    background-color: #FF5733; /* Bright orange */
+    color: #FFF;
+    border: 2px solid #FFC300;
+}
+
+.vivid-style h2 {
+    color: #FFC300; /* Yellow */
+} 

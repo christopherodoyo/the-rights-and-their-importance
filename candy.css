@@ -1,0 +1,10 @@
+/* candy.css - Styles for a soft, playful theme */
+.candy-style {
+    background-color: #FFC0CB; /* Light pink */
+    color: #555;
+    border: 2px solid #ADD8E6; /* Light blue */
+}
+
+.candy-style h2 {
+    color: #87CEEB; /* Sky blue */
+}
